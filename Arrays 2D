@@ -1,0 +1,93 @@
+Arrays 2D - Sum of Matrix:
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        int c=sc.nextInt();
+        int arr[][]=new int[r][c];
+        for(int i=0;i<r;i++){
+            for(int j=0;j<c;j++){
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        int sum=0;
+        for(int i=0;i<r;i++){
+                        for(int j=0;j<c;j++){
+                sum=sum+arr[i][j];
+            }
+        }
+            System.out.print("Sum of Matrix : "+sum);
+        
+    }
+}
+
+
+Arrays 2D - Count Even and Odd Numbers in Matrix:
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[][]=new int[n][n];
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        int o=0;
+        int e=0;
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                if(arr[i][j]%2==0){
+                    e++;
+                }
+                else{
+                    o++;
+                }
+            }
+        }
+        System.out.print(e+" "+o);
+    }
+}
+
+
+Arrays 2D - Upper triangular matrix:
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[][]=new int[n][n];
+        for(int i=0;i<n;i++){
+            for(int j=0;j<n;j++){
+                arr[i][j]=sc.nextInt();
+            }
+        }
+        int c=0;
+        for(int i=0;i<n;i++){
+            for(int j=0;j<i;j++){
+                if(arr[i][j]==0){
+                    c++;
+                }
+            }
+        }
+        if(c==3){
+            System.out.println("Upper triangular matrix");
+        } 
+        else{
+            System.out.println("Not an Upper triangular matrix");
+        } 
+    }
+}
+
+
